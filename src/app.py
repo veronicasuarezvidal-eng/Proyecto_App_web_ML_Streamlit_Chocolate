@@ -16,7 +16,7 @@ st.title("🍫 Predicción de Ventas de Chocolate")
 
 st.sidebar.header("Configuracion")
 
-
+## link : http://localhost:8501/
 meses_a_predecir = st.sidebar.slider(
     "Meses a predecir",
     min_value = 1,
